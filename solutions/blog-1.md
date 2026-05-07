@@ -4,7 +4,13 @@
  
   any>>
    any called typeHole, Because  the any type says "trust me , I know what I'm doing.
-   so when 
+  e.g:
+
+
+  let value: any = "Hello";
+value.toUpperCase();
+value.notARealMethod();
+value();
 
 
 
